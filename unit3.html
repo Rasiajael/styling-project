@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Basics Example</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Universal selector */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 16px; /* base font size */
+            color: #333;
+            background-color: #f4f4f4;
+            line-height: 1.5;
+        }
+
+        h1 {
+            font-size: 2rem; /* relative unit */
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1em; /* relative unit */
+            margin: 0.5em 0;
+            color: #555;
+        }
+
+        /* Class selector */
+        .highlight {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+
+        /* ID selector */
+        #special {
+            background-color: #3498db;
+            color: white;
+            padding: 1em;
+            border-radius: 0.5em;
+        }
+
+        /* Grouping selector */
+        h2, h3 {
+            margin-top: 1rem;
+            color: #16a085;
+        }
+
+        /* Attribute selector */
+        a[href^="https"] {
+            color: #2980b9;
+            text-decoration: none;
+        }
+
+        /* Pseudo-class */
+        a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus {
+            outline: 2px dashed #e67e22;
+        }
+
+        /* Pseudo-elements */
+        p::before {
+            content: "★ ";
+            color: gold;
+        }
+
+        p::after {
+            content: " ★";
+            color: gold;
+        }
+
+        /* Backgrounds */
+        .gradient-box {
+            width: 80%;
+            margin: 1em auto;
+            padding: 1em;
+            background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+            border-radius: 1em;
+            text-align: center;
+        }
+
+        /* Borders */
+        .border-box {
+            border: 2px solid #2ecc71;
+            border-radius: 1em;
+            padding: 1em;
+            margin: 1em 0;
+        }
+
+        /* Box model */
+        .box {
+            width: 50%;
+            padding: 1em;
+            margin: 1em auto;
+            border: 2px solid #34495e;
+            background-color: #ecf0f1;
+        }
+
+        /* Using relative (%) width */
+        .relative-box {
+            width: 60%;
+            margin: 1em auto;
+            padding: 1em;
+            background-color: #f1c40f;
+            border-radius: 0.5em;
+        }
+
+        /* Color examples */
+        .color-sample {
+            margin: 1em 0;
+            padding: 1em;
+            background-color: rgb(52, 152, 219);
+            color: hsl(0, 0%, 100%);
+        }
+
+    </style>
+</head>
+<body>
+
+<h1>CSS Basics Example</h1>
+
+<p>This is a normal paragraph.</p>
+<p class="highlight">This is a highlighted paragraph using class selector.</p>
+
+<div id="special">
+    This box uses ID selector with background color and padding.
+</div>
+
+<h2>Grouped Heading Example</h2>
+<h3>Subheading Example</h3>
+
+<a href="https://example.com">This is a link</a>
+
+<div class="gradient-box">
+    This box uses a linear gradient background.
+</div>
+
+<div class="border-box">
+    This box has a border and border-radius.
+</div>
+
+<div class="box">
+    This box demonstrates the box model with padding, margin, and border.
+</div>
+
+<div class="relative-box">
+    This box uses relative width (%) and padding.
+</div>
+
+<div class="color-sample">
+    This box demonstrates rgb and hsl color usage.
+</div>
+
+</body>
+</html>
